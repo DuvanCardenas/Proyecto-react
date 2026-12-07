@@ -4,6 +4,7 @@ import Perfil from './components/Perfil';
 import SobreMi from './components/SobreMi';
 import Formacion from './components/Formacion';
 import Habilidades from './components/Habilidades';
+import Contacto from './components/Contacto';
 import Footer from './components/Footer';
 
 const App = () => {
@@ -24,6 +25,9 @@ const App = () => {
         </div>
         <div className="col-12">
           <Habilidades />
+        </div>
+        <div className="col-12">
+          <Contacto />
         </div>
         <div className="col-12">
           <Footer />
