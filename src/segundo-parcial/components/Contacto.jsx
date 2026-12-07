@@ -115,7 +115,7 @@ const Contacto = () => {
 
   return (
     <section id="contacto" className="py-5 section-contact">
-      <div className="container">
+      <div className="container reveal">
         <div className="text-center mb-5">
           <span className="section-badge">CONTACTO</span>
           <h2 className="section-title mt-2">¿Hablamos sobre tu próximo proyecto?</h2>
